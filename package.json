@@ -1,0 +1,17 @@
+{
+  "name": "footprint",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "fflate": "^0.8.4"
+  },
+  "devDependencies": {
+    "vite": "^8.4.1"
+  },
+  "private": true,
+  "type": "module"
+}
